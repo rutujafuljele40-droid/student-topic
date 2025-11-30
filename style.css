@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e88e5, #42a5f5);
+  height: 100vh;
+  font-family: "Segoe UI", Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  width: 380px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.2);
+}
+
+h2 {
+  text-align: center;
+  color: #1e88e5;
+  margin-bottom: 20px;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: 600;
+  display: block;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 2px solid #e0e0e0;
+}
+
+button {
+  width: 48%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.submit-btn {
+  background: #1e88e5;
+}
+
+.skip-btn {
+  background: #757575;
+}
+
+#newStudentDiv {
+  display: none;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: space-between;
+}

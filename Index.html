@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <base target="_top">
+
+  <!-- LOAD CSS FROM NETLIFY -->
+  <link rel="stylesheet" href="https://studenttopic.pages.dev/style.css">
+</head>
+
+<body>
+
+<div class="card">
+
+  <h2>Faculty Daily Topic Form</h2>
+
+  <!-- Email Input -->
+  <label>Faculty Email:</label>
+  <input type="email" id="facultyEmail" placeholder="Enter your email" onblur="validateFacultyEmail()">
+
+  <label>Batch:</label>
+  <input id="batch" type="text" readonly>
+
+  <label>Previous Topic:</label>
+  <input id="previousTopic" type="text" readonly>
+
+  <label>Student Type:</label>
+  <select id="studentType" onchange="toggleStudentType()">
+    <option value="regular">Regular Student</option>
+    <option value="new">New Student</option>
+  </select>
+
+  <div id="studentDiv">
+    <label>Select Student:</label>
+    <select id="studentList"></select>
+  </div>
+
+  <div id="newStudentDiv">
+    <label>Enter New Student Name:</label>
+    <input type="text" id="newStudentName">
+  </div>
+
+  <label>Topic:</label>
+  <input type="text" id="topic">
+
+  <div class="btn-row">
+    <button class="submit-btn" onclick="submitForm()">Submit</button>
+    <button class="skip-btn" onclick="skipTopic()">Skip</button>
+  </div>
+
+</div>
+
+<!-- REDIRECT LOGIC (only for local preview) -->
+<script>
+  const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzb8dqPdYzTwrQwJXTRcpCne2yA7jFNXYlKkHigt1JbjCvNK5B-Drc9yahT7rmmwcVg8g/exec";
+
+  if (
+    location.href.startsWith("file://") ||
+    location.hostname === "localhost" ||
+    location.hostname === "127.0.0.1"
+  ) {
+    window.location.href = WEB_APP_URL;
+  }
+</script>
+
+<!-- LOAD JS FROM NETLIFY -->
+<script src="https://studenttopic.pages.dev/script.js"></script>
+
+</body>
+</html>
